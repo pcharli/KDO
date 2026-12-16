@@ -256,3 +256,24 @@
       transition-duration: .01ms !important;
     }
   }
+
+  /* Rapprocher les boutons Modifier et Supprimer */
+
+#app main li:has(> button.bg-blue-500 + button.bg-red-500) {
+    justify-content: flex-start;
+    gap: 8px;
+}
+
+#app main li:has(> button.bg-blue-500 + button.bg-red-500) > div {
+    flex: 1;
+    min-width: 0;
+}
+
+#app main li > button.bg-blue-500 {
+    margin-right: 0;
+    flex-shrink: 0;
+}
+
+#app main li > button.bg-red-500 {
+    flex-shrink: 0;
+}
