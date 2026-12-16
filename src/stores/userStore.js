@@ -12,7 +12,7 @@ export const useUserStore = defineStore('user', {
 
   actions: {
     async fetchUsers() {
-      const res = await fetch(BASE + 'users.json')
+      const res = await fetch(BASE + '/users.json')
       const json = await res.json()
 
       // Si json est null → on force un objet vide
