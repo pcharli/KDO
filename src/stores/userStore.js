@@ -38,7 +38,7 @@ export const useUserStore = defineStore('user', {
       // Si l’utilisateur n'existe pas → on le crée
       if (!existingUser) {
         const newUser = { name, passcode }
-        const postRes = await fetch(BASE + 'users.json', {
+        const postRes = await fetch(BASE + '/users.json', {
           method: 'POST',
           body: JSON.stringify(newUser),
           headers: { 'Content-Type': 'application/json' }
