@@ -2,7 +2,7 @@ import { defineStore } from 'pinia'
 import { useWishesStore } from './wishesStore.js'
 
 
-const BASE = 'https://ingrwf12-default-rtdb.europe-west1.firebasedatabase.app/kdo/'
+const BASE = 'https://kdo-de-nowel-default-rtdb.europe-west1.firebasedatabase.app/kdo'
 
 export const useUserStore = defineStore('user', {
   state: () => ({
