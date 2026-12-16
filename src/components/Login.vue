@@ -8,7 +8,7 @@
     </div>
 
     <div class="mb-4">
-      <label class="block mb-1">Passcode</label>
+      <label class="block mb-1">Mot de passe</label>
       <input type="password" v-model="passcode" class="w-full border p-2 rounded" />
     </div>
 
