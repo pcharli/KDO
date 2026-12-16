@@ -39,7 +39,7 @@ const submitLogin = async () => {
   }
 
   try {
-    await userStore.login(name.value, passcode.value)
+    await userStore.login(name.value.toLowerCase(), passcode.value)
     error.value = ''
     router.push('/') // ⬅️ Redirection après login
   } catch (e) {
